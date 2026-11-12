@@ -1,0 +1,17 @@
+{
+  "dependencies": {
+    "three": "0.180.0",
+    "three-custom-shader-material": "6.4.0"
+  },
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node server.cjs",
+    "postinstall": "node scripts/prepare-vendor.mjs",
+    "build": "node scripts/build.mjs"
+  },
+  "devDependencies": {
+    "playwright-core": "1.56.1"
+  },
+  "name": "metis-digital-fashion"
+}
